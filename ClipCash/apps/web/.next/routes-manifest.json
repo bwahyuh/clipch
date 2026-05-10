@@ -1,0 +1,300 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/api/clips/[clipId]",
+      "regex": "^/api/clips/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPclipId": "nxtPclipId"
+      },
+      "namedRegex": "^/api/clips/(?<nxtPclipId>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/files/clips/[videoId]/[clipId]",
+      "regex": "^/api/files/clips/([^/]+?)/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPvideoId": "nxtPvideoId",
+        "nxtPclipId": "nxtPclipId"
+      },
+      "namedRegex": "^/api/files/clips/(?<nxtPvideoId>[^/]+?)/(?<nxtPclipId>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/files/clips-dir/[videoId]",
+      "regex": "^/api/files/clips\\-dir/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPvideoId": "nxtPvideoId"
+      },
+      "namedRegex": "^/api/files/clips\\-dir/(?<nxtPvideoId>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/projects/[videoId]",
+      "regex": "^/api/projects/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPvideoId": "nxtPvideoId"
+      },
+      "namedRegex": "^/api/projects/(?<nxtPvideoId>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/projects/[videoId]/clips/[clipId]",
+      "regex": "^/api/projects/([^/]+?)/clips/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPvideoId": "nxtPvideoId",
+        "nxtPclipId": "nxtPclipId"
+      },
+      "namedRegex": "^/api/projects/(?<nxtPvideoId>[^/]+?)/clips/(?<nxtPclipId>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/transcript/[videoId]",
+      "regex": "^/api/transcript/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPvideoId": "nxtPvideoId"
+      },
+      "namedRegex": "^/api/transcript/(?<nxtPvideoId>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/api/cache-directory",
+      "regex": "^/api/cache\\-directory(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/cache\\-directory(?:/)?$"
+    },
+    {
+      "page": "/api/cache-info",
+      "regex": "^/api/cache\\-info(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/cache\\-info(?:/)?$"
+    },
+    {
+      "page": "/api/cancel-render",
+      "regex": "^/api/cancel\\-render(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/cancel\\-render(?:/)?$"
+    },
+    {
+      "page": "/api/cut-video",
+      "regex": "^/api/cut\\-video(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/cut\\-video(?:/)?$"
+    },
+    {
+      "page": "/api/debug/metadata",
+      "regex": "^/api/debug/metadata(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/debug/metadata(?:/)?$"
+    },
+    {
+      "page": "/api/detect-faces",
+      "regex": "^/api/detect\\-faces(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/detect\\-faces(?:/)?$"
+    },
+    {
+      "page": "/api/detect-hooks",
+      "regex": "^/api/detect\\-hooks(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/detect\\-hooks(?:/)?$"
+    },
+    {
+      "page": "/api/download-preview",
+      "regex": "^/api/download\\-preview(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/download\\-preview(?:/)?$"
+    },
+    {
+      "page": "/api/download-progress",
+      "regex": "^/api/download\\-progress(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/download\\-progress(?:/)?$"
+    },
+    {
+      "page": "/api/download-source",
+      "regex": "^/api/download\\-source(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/download\\-source(?:/)?$"
+    },
+    {
+      "page": "/api/download-video",
+      "regex": "^/api/download\\-video(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/download\\-video(?:/)?$"
+    },
+    {
+      "page": "/api/files/open-folder",
+      "regex": "^/api/files/open\\-folder(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/files/open\\-folder(?:/)?$"
+    },
+    {
+      "page": "/api/generate-clips",
+      "regex": "^/api/generate\\-clips(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/generate\\-clips(?:/)?$"
+    },
+    {
+      "page": "/api/get-rendered-video",
+      "regex": "^/api/get\\-rendered\\-video(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/get\\-rendered\\-video(?:/)?$"
+    },
+    {
+      "page": "/api/health",
+      "regex": "^/api/health(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/health(?:/)?$"
+    },
+    {
+      "page": "/api/list-formats",
+      "regex": "^/api/list\\-formats(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/list\\-formats(?:/)?$"
+    },
+    {
+      "page": "/api/local-preview",
+      "regex": "^/api/local\\-preview(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/local\\-preview(?:/)?$"
+    },
+    {
+      "page": "/api/open-cache-folder",
+      "regex": "^/api/open\\-cache\\-folder(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/open\\-cache\\-folder(?:/)?$"
+    },
+    {
+      "page": "/api/projects",
+      "regex": "^/api/projects(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/projects(?:/)?$"
+    },
+    {
+      "page": "/api/render-progress",
+      "regex": "^/api/render\\-progress(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/render\\-progress(?:/)?$"
+    },
+    {
+      "page": "/api/save-clip",
+      "regex": "^/api/save\\-clip(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/save\\-clip(?:/)?$"
+    },
+    {
+      "page": "/api/settings/cache-config",
+      "regex": "^/api/settings/cache\\-config(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/settings/cache\\-config(?:/)?$"
+    },
+    {
+      "page": "/api/settings/cache-directory",
+      "regex": "^/api/settings/cache\\-directory(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/settings/cache\\-directory(?:/)?$"
+    },
+    {
+      "page": "/api/settings/cookies",
+      "regex": "^/api/settings/cookies(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/settings/cookies(?:/)?$"
+    },
+    {
+      "page": "/api/sync/metadata",
+      "regex": "^/api/sync/metadata(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/sync/metadata(?:/)?$"
+    },
+    {
+      "page": "/api/transcribe",
+      "regex": "^/api/transcribe(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/transcribe(?:/)?$"
+    },
+    {
+      "page": "/api/transcribe-clip",
+      "regex": "^/api/transcribe\\-clip(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/transcribe\\-clip(?:/)?$"
+    },
+    {
+      "page": "/api/transcribe-file",
+      "regex": "^/api/transcribe\\-file(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/transcribe\\-file(?:/)?$"
+    },
+    {
+      "page": "/api/transcribe-local",
+      "regex": "^/api/transcribe\\-local(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/transcribe\\-local(?:/)?$"
+    },
+    {
+      "page": "/api/translate-segments",
+      "regex": "^/api/translate\\-segments(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/translate\\-segments(?:/)?$"
+    },
+    {
+      "page": "/api/upload-source",
+      "regex": "^/api/upload\\-source(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/upload\\-source(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

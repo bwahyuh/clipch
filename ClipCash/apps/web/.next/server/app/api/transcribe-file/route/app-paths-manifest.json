@@ -1,0 +1,3 @@
+{
+  "/api/transcribe-file/route": "app/api/transcribe-file/route.js"
+}

@@ -1,0 +1,3 @@
+{
+  "/api/files/clips-dir/[videoId]/route": "app/api/files/clips-dir/[videoId]/route.js"
+}

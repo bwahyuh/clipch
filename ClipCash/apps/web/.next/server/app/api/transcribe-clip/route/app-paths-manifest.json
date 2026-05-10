@@ -1,0 +1,3 @@
+{
+  "/api/transcribe-clip/route": "app/api/transcribe-clip/route.js"
+}

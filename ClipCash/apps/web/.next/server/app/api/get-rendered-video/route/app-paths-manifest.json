@@ -1,0 +1,3 @@
+{
+  "/api/get-rendered-video/route": "app/api/get-rendered-video/route.js"
+}

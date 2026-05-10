@@ -1,0 +1,3 @@
+{
+  "/api/transcribe-local/route": "app/api/transcribe-local/route.js"
+}

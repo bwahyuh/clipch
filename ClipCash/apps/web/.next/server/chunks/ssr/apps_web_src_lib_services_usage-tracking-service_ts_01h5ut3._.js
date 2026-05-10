@@ -1,0 +1,3 @@
+module.exports=[2583,a=>{"use strict";let b={transcriptionTokens:0,transcriptionRequests:0,hooksTokens:0,hooksRequests:0,lastUpdated:new Date().toISOString()};a.s(["getUsageSummary",0,function(){return{totalTokens:b.transcriptionTokens+b.hooksTokens,transcription:{tokens:b.transcriptionTokens,requests:b.transcriptionRequests},hooks:{tokens:b.hooksTokens,requests:b.hooksRequests},lastUpdated:b.lastUpdated}}])}];
+
+//# sourceMappingURL=apps_web_src_lib_services_usage-tracking-service_ts_01h5ut3._.js.map
